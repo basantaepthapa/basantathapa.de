@@ -22,7 +22,7 @@
     "o_en": "Public Service Lab",
     "n_de": "",
     "n_en": "",
-    "logo": "",
+    "logo": "/uploads/logos/psl.png",
     "url": ""
    },
    {
@@ -50,7 +50,7 @@
     "o_en": "GovTech4All Ambassador Network (EU)",
     "n_de": "Bringt deutsche GovTech-Erfahrungen in den europäischen Austausch ein",
     "n_en": "Brings German GovTech experience into the European exchange",
-    "logo": "",
+    "logo": "/uploads/logos/govtech4all.png",
     "url": "https://interoperable-europe.ec.europa.eu/collection/eugovtech/news/announcing-govtech4all-ambassador-network"
    },
    {
@@ -73,7 +73,7 @@
     "n_de": "Verantwortlich für Finanzen und Freiwilligenmanagement",
     "n_en": "Responsible for finance and volunteer management",
     "logo": "/uploads/logos/asa.png",
-    "url": ""
+    "url": "https://www.asa-ff.de/"
    },
    {
     "when": "2010–2014",
@@ -157,17 +157,6 @@
     "n_en": "Section on policy analysis and public administration, Forum of Young Policy and Public Administration Researchers, topic group on internet and politics",
     "logo": "/uploads/logos/dvpw.png",
     "url": "https://www.dvpw.de/"
-   },
-   {
-    "when": "",
-    "t_de": "ECPR Research Network on Knowledge and Governance",
-    "t_en": "ECPR Research Network on Knowledge and Governance",
-    "o_de": "European Consortium for Political Research",
-    "o_en": "European Consortium for Political Research",
-    "n_de": "",
-    "n_en": "",
-    "logo": "/uploads/logos/ecpr.png",
-    "url": "https://ecpr.eu/"
    }
   ]
  },
