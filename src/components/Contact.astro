@@ -4,10 +4,36 @@ import { routes, t, EMAIL, SOCIAL } from '../i18n.js';
 const { lang } = Astro.props;
 const s = t[lang];
 const de = lang === 'de';
+const desc = {
+  LinkedIn: ['Werdegang und aktuelle Beiträge', 'Career and recent posts'],
+  ResearchGate: ['Wissenschaftliche Publikationen', 'Academic publications'],
+  'Google Scholar': ['Publikationen und Zitationen', 'Publications and citations'],
+};
 ---
-<Base lang={lang} title={s.nav.contact} current="contact" alt={routes.contact[de ? 'en' : 'de']}>
+<Base lang={lang} title={s.nav.contact} current="contact" alt={routes.contact[de ? 'en' : 'de']} hideFootSocial>
   <h1>{s.nav.contact}</h1>
-  <p class="lead">{de ? 'Ich freue mich über Nachrichten, am besten per E-Mail.' : 'I am happy to hear from you, ideally by email.'}</p>
-  <p><a class="btn" href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
-  <div class="links">{SOCIAL.map((l) => <a href={l.href}>{l.label}</a>)}</div>
+  <p class="lead">{de
+    ? 'Ob Anfrage für einen Vortrag, eine Moderation oder ein Interview oder einfach Austausch zur Verwaltungsdigitalisierung: Ich freue mich über Nachrichten, am liebsten per E-Mail.'
+    : 'Whether you would like me to speak, moderate or give an interview, or simply want to talk about digital government: I am happy to hear from you, ideally by email.'}</p>
+
+  <div class="contact-mail riso-shadow">
+    <span class="cm-label">{de ? 'E-Mail' : 'Email'}</span>
+    <a class="cm-addr" href={`mailto:${EMAIL}`}>{EMAIL}</a>
+    <div class="cm-actions">
+      <a class="btn" href={`mailto:${EMAIL}`}>{de ? 'E-Mail schreiben' : 'Send an email'}</a>
+      <button class="btn btn-ghost" type="button" data-copy={EMAIL} data-done={de ? 'Kopiert ✓' : 'Copied ✓'}>{de ? 'Adresse kopieren' : 'Copy address'}</button>
+    </div>
+  </div>
+
+  <h2 class="contact-h">{de ? 'Profile' : 'Profiles'}</h2>
+  <ul class="contact-profiles">
+    {SOCIAL.map((l) => (
+      <li><a href={l.href} rel="me noopener"><strong>{l.label}</strong><span>{desc[l.label]?.[de ? 0 : 1]}</span></a></li>
+    ))}
+  </ul>
+  <script is:inline>
+    document.querySelectorAll('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(b.dataset.copy); const o = b.textContent; b.textContent = b.dataset.done; setTimeout(() => (b.textContent = o), 1800); } catch (e) {}
+    }));
+  </script>
 </Base>

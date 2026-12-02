@@ -2,6 +2,7 @@
 title: Ich bin GovTech4All Ambassador
 date: '2026-10-02'
 lang: de
+image: /uploads/illus/europa-netzwerk.jpg
 categories:
 - causes
 ---

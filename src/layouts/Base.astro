@@ -7,7 +7,7 @@ import '@fontsource/source-sans-3/600.css';
 import '../styles/global.css';
 import { routes, t, SOCIAL, SAME_AS } from '../i18n.js';
 
-const { lang = 'de', title, description = '', current = '', alt, contentLang, banner } = Astro.props;
+const { lang = 'de', title, description = '', current = '', alt, contentLang, banner, hideFootSocial } = Astro.props;
 const s = t[lang];
 const other = lang === 'de' ? 'en' : 'de';
 const altHref = alt ?? routes.home[other];
@@ -83,7 +83,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <footer class="site-footer" lang={lang}>
     <div class="wrap">
       <span>© {new Date().getFullYear()} Basanta E.P. Thapa</span>
-      <span class="foot-social">{SOCIAL.map((l) => <a href={l.href} rel="me">{l.label}</a>)}</span>
+      {!hideFootSocial && <span class="foot-social">{SOCIAL.map((l) => <a href={l.href} rel="me">{l.label}</a>)}</span>}
       <span><a href={routes.imprint[lang]}>{s.imprint}</a> · <a href={routes.privacy[lang]}>{s.privacy}</a></span>
     </div>
   </footer>
