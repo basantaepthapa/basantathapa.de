@@ -37,6 +37,15 @@
   "en": "Volunteering",
   "items": [
    {
+    "when": "seit 2026",
+    "t_de": "Ambassador",
+    "t_en": "Ambassador",
+    "o_de": "GovTech4All Ambassador Network (EU)",
+    "o_en": "GovTech4All Ambassador Network (EU)",
+    "n_de": "Bringt deutsche GovTech-Erfahrungen in den europäischen Austausch ein",
+    "n_en": "Brings German GovTech experience into the European exchange"
+   },
+   {
     "when": "2019–2022",
     "t_de": "Gründer",
     "t_en": "Founder",
