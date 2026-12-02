@@ -10,7 +10,9 @@
     "o_de": "Behörden Spiegel und Stackfield",
     "o_en": "Behörden Spiegel and Stackfield",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "/uploads/logos/behoerdenspiegel.png",
+    "url": "https://www.behoerden-spiegel.de/"
    },
    {
     "when": "2025",
@@ -19,7 +21,9 @@
     "o_de": "Public Service Lab",
     "o_en": "Public Service Lab",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "",
+    "url": ""
    },
    {
     "when": "seit 2024",
@@ -28,7 +32,9 @@
     "o_de": "Föderales IT-Standardisierungsboard",
     "o_en": "Federal IT Standardisation Board",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "/uploads/logos/itplr.png",
+    "url": "https://www.it-planungsrat.de/"
    }
   ]
  },
@@ -43,7 +49,9 @@
     "o_de": "GovTech4All Ambassador Network (EU)",
     "o_en": "GovTech4All Ambassador Network (EU)",
     "n_de": "Bringt deutsche GovTech-Erfahrungen in den europäischen Austausch ein",
-    "n_en": "Brings German GovTech experience into the European exchange"
+    "n_en": "Brings German GovTech experience into the European exchange",
+    "logo": "",
+    "url": "https://interoperable-europe.ec.europa.eu/collection/eugovtech/news/announcing-govtech4all-ambassador-network"
    },
    {
     "when": "2019–2022",
@@ -52,7 +60,9 @@
     "o_de": "N3GZ – Nachwuchsnetzwerk Digitale Verwaltung im NEGZ e. V.",
     "o_en": "N3GZ – young professionals’ network for digital government at NEGZ",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "/uploads/logos/n3gz.png",
+    "url": "https://n3gz.org/"
    },
    {
     "when": "2014–2020",
@@ -61,7 +71,9 @@
     "o_de": "asa-ff e. V. – Netzwerk für Globales Lernen",
     "o_en": "asa-ff e. V. – network for global learning",
     "n_de": "Verantwortlich für Finanzen und Freiwilligenmanagement",
-    "n_en": "Responsible for finance and volunteer management"
+    "n_en": "Responsible for finance and volunteer management",
+    "logo": "/uploads/logos/asa.png",
+    "url": ""
    },
    {
     "when": "2010–2014",
@@ -70,7 +82,9 @@
     "o_de": "ASA-Programm",
     "o_en": "ASA programme",
     "n_de": "Gewählter Ehrenamtlichenvertreter, Tutor der Stipendiat:innen",
-    "n_en": "Elected volunteer representative, tutor for scholarship holders"
+    "n_en": "Elected volunteer representative, tutor for scholarship holders",
+    "logo": "/uploads/logos/asa.png",
+    "url": "https://www.asa-programm.de/"
    }
   ]
  },
@@ -85,7 +99,9 @@
     "o_de": "",
     "o_en": "",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "/uploads/logos/d64.png",
+    "url": "https://d64.eu/"
    },
    {
     "when": "",
@@ -94,7 +110,9 @@
     "o_de": "",
     "o_en": "",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "/uploads/logos/negz.png",
+    "url": "https://negz.org/"
    },
    {
     "when": "",
@@ -103,7 +121,9 @@
     "o_de": "",
     "o_en": "",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "/uploads/logos/n3gz.png",
+    "url": "https://n3gz.org/"
    },
    {
     "when": "",
@@ -112,7 +132,9 @@
     "o_de": "",
     "o_en": "",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "/uploads/logos/awv.png",
+    "url": "https://www.awv-net.de/"
    },
    {
     "when": "",
@@ -121,7 +143,9 @@
     "o_de": "",
     "o_en": "",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "/uploads/logos/hertie.png",
+    "url": "https://www.hertie-school.org/"
    },
    {
     "when": "",
@@ -130,7 +154,9 @@
     "o_de": "",
     "o_en": "",
     "n_de": "Sektion Policy-Analyse und Verwaltungswissenschaft, Forum Junge Staats-, Policy- und Verwaltungsforschung, Themengruppe Internet und Politik",
-    "n_en": "Section on policy analysis and public administration, Forum of Young Policy and Public Administration Researchers, topic group on internet and politics"
+    "n_en": "Section on policy analysis and public administration, Forum of Young Policy and Public Administration Researchers, topic group on internet and politics",
+    "logo": "/uploads/logos/dvpw.png",
+    "url": "https://www.dvpw.de/"
    },
    {
     "when": "",
@@ -139,7 +165,9 @@
     "o_de": "European Consortium for Political Research",
     "o_en": "European Consortium for Political Research",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "/uploads/logos/ecpr.png",
+    "url": "https://ecpr.eu/"
    }
   ]
  },
@@ -154,7 +182,9 @@
     "o_de": "Humboldt-Universität zu Berlin, BA Informationswissenschaft",
     "o_en": "Humboldt University of Berlin, BA Information Science",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "/uploads/logos/hu.png",
+    "url": "https://www.hu-berlin.de/"
    },
    {
     "when": "2016",
@@ -163,7 +193,9 @@
     "o_de": "Universität Potsdam, BA Politik und Verwaltung",
     "o_en": "University of Potsdam, BA Politics and Administration",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "/uploads/logos/up.png",
+    "url": "https://www.uni-potsdam.de/"
    },
    {
     "when": "2015",
@@ -172,7 +204,9 @@
     "o_de": "Hochschule Merseburg, BA Soziale Arbeit",
     "o_en": "Merseburg University of Applied Sciences, BA Social Work",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "/uploads/logos/merseburg.png",
+    "url": "https://www.hs-merseburg.de/"
    },
    {
     "when": "2013–2014",
@@ -181,7 +215,9 @@
     "o_de": "Hertie School of Governance, Master of Public Policy",
     "o_en": "Hertie School of Governance, Master of Public Policy",
     "n_de": "Kurskonzeption und Benotung für Prof. Björn Niehaves",
-    "n_en": "Course design and grading for Prof. Björn Niehaves"
+    "n_en": "Course design and grading for Prof. Björn Niehaves",
+    "logo": "/uploads/logos/hertie.png",
+    "url": "https://www.hertie-school.org/"
    }
   ]
  },

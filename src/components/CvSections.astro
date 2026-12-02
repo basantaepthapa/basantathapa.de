@@ -19,7 +19,7 @@ const studies = de ? '/studium/' : '/en/studies/';
             <li>
               {(e.when || e.logo) && <span class="when">{e.when && <span>{de ? e.when : e.when.replace('seit', 'since')}</span>}{e.logo && <span class="cv-logo"><img src={e.logo} alt="" loading="lazy" width="40" height="40" /></span>}</span>}
               <span class="what">
-                <strong>{e[`t_${lang}`]}</strong>
+                <strong>{!e[`o_${lang}`] && e.url ? <a href={e.url} rel="noopener">{e[`t_${lang}`]}</a> : e[`t_${lang}`]}</strong>
                 {e[`o_${lang}`] && <><br />{e.url ? <a href={e.url} rel="noopener">{e[`o_${lang}`]}</a> : <span>{e[`o_${lang}`]}</span>}</>}
                 {e[`n_${lang}`] && <><br /><span class="muted small">{e[`n_${lang}`]}</span></>}
                 {e.studies && <><br /><a class="cv-deeplink small" href={`${studies}#${e.studies}`}>{de ? 'Kurse und Studienarbeiten →' : 'Courses and papers →'}</a></>}
