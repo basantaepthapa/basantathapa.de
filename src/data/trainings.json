@@ -11,7 +11,9 @@
     "o_en": "Think Tank Lab by DGAP and MERICS",
     "n_de": "Module: Sectoral Change and Managing Research Projects · Working on Leadership Challenges · Leading a Team and Organizational Change",
     "n_en": "Modules: Sectoral Change and Managing Research Projects · Working on Leadership Challenges · Leading a Team and Organizational Change",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/thinktanklab.png",
+    "url": "https://dgap.org/en/research/programs/think-tank-lab"
    },
    {
     "when": "2020–2021",
@@ -21,7 +23,9 @@
     "o_en": "Potsdam Graduate School, University of Potsdam",
     "n_de": "156 Unterrichtsstunden: Einführung in die Wissenschaftskommunikation · Strategische Wissenschaftskommunikation · Visualisierung wissenschaftlicher Daten · Medientraining · Rechtsfragen · Social Media · Online-Journalismus und multimediales Storytelling · Wissenschaftliche Politikberatung · „Wissenschaft. Verständlich. Schreiben.“ (NaWik)",
     "n_en": "156 hours: introduction to science communication · strategic science communication · data visualisation · media training · legal questions · social media · online journalism and multimedia storytelling · scientific policy advice · “Wissenschaft. Verständlich. Schreiben.” (NaWik)",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/up.png",
+    "url": "https://www.uni-potsdam.de/de/pogs/"
    },
    {
     "when": "2018–2019",
@@ -31,7 +35,9 @@
     "o_en": "LEAD Academy (now LEAD Forward), Berlin",
     "n_de": "Module: Leading in the Digital Age · Szenarienwerkstatt · Autorität und Leadership · Dialogprozesse planen",
     "n_en": "Modules: Leading in the Digital Age · scenario workshop · authority and leadership · planning dialogue processes",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/lead.png",
+    "url": "https://lead.berlin/"
    },
    {
     "when": "seit 2010",
@@ -41,7 +47,9 @@
     "o_en": "GreenCampus, the training academy of the Heinrich Böll Foundation",
     "n_de": "120 von 130 Unterrichtsstunden, Einzelseminare unten",
     "n_en": "120 of 130 hours; individual seminars below",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/de/greencampus"
    }
   ]
  },
@@ -58,7 +66,8 @@
     "n_de": "Lernpfad, 5,5 Stunden: strategisches Denken, emotionale Intelligenz, zwischenmenschliche Kommunikation",
     "n_en": "Learning path, 5.5 hours: strategic thinking, emotional intelligence, interpersonal communication",
     "url": "https://www.linkedin.com/learning/certificates/7d56f2808ce41540b235a8beb171160fa51cabed04a24cb6b6680330fe95926b",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/linkedin.png"
    },
    {
     "when": "2026",
@@ -69,7 +78,8 @@
     "n_de": "Lernpfad, 3,5 Stunden",
     "n_en": "Learning path, 3.5 hours",
     "url": "https://www.linkedin.com/learning/certificates/758a8648ac6d2c158533a73c51d14804805f7bb61f646a4fa75b2c8473587a3e",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/linkedin.png"
    },
    {
     "when": "2026",
@@ -80,7 +90,8 @@
     "n_de": "Lernpfad, 4,5 Stunden",
     "n_en": "Learning path, 4.5 hours",
     "url": "https://www.linkedin.com/learning/certificates/63284f3bf15ce9f68460c6ca8e9b39e1d0bb8e9080b3ac24dfe3b050073e1700",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/linkedin.png"
    },
    {
     "when": "2025",
@@ -90,7 +101,9 @@
     "o_en": "iversity",
     "n_de": "Onlinekurs",
     "n_en": "Online course",
-    "top": true
+    "top": true,
+    "logo": "",
+    "url": "https://iversity.org/"
    },
    {
     "when": "2022",
@@ -100,7 +113,9 @@
     "o_en": "DTAD Deutscher Auftragsdienst, Berlin",
     "n_de": "Vergaberecht und eVergabe für Bieter",
     "n_en": "Procurement law and e-procurement for bidders",
-    "top": true
+    "top": true,
+    "logo": "",
+    "url": "https://www.dtad.com/"
    },
    {
     "when": "2018–2022",
@@ -110,7 +125,9 @@
     "o_en": "Fraunhofer FOKUS, Berlin",
     "n_de": "",
     "n_en": "",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/fraunhofer.png",
+    "url": "https://www.fokus.fraunhofer.de/"
    },
    {
     "when": "2015",
@@ -120,7 +137,9 @@
     "o_en": "Potsdam Graduate School, University of Potsdam",
     "n_de": "Workshop mit Follow-up",
     "n_en": "Workshop with follow-up session",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/up.png",
+    "url": "https://www.uni-potsdam.de/de/pogs/"
    }
   ]
  },
@@ -136,7 +155,9 @@
     "o_en": "Adult education centre Friedrichshain-Kreuzberg, Berlin",
     "n_de": "Dreitägiger Kurs",
     "n_en": "Three-day course",
-    "top": true
+    "top": true,
+    "logo": "",
+    "url": "https://www.berlin.de/vhs/volkshochschulen/friedrichshain-kreuzberg/"
    },
    {
     "when": "2020",
@@ -146,7 +167,9 @@
     "o_en": "Adult education centre Friedrichshain-Kreuzberg, Berlin",
     "n_de": "Zweitägiger Kurs",
     "n_en": "Two-day course",
-    "top": true
+    "top": true,
+    "logo": "",
+    "url": "https://www.berlin.de/vhs/volkshochschulen/friedrichshain-kreuzberg/"
    },
    {
     "when": "2018–2022",
@@ -156,7 +179,9 @@
     "o_en": "Fraunhofer FOKUS, Berlin",
     "n_de": "",
     "n_en": "",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/fraunhofer.png",
+    "url": "https://www.fokus.fraunhofer.de/"
    },
    {
     "when": "2015",
@@ -166,7 +191,9 @@
     "o_en": "Potsdam Graduate School, University of Potsdam",
     "n_de": "",
     "n_en": "",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/up.png",
+    "url": "https://www.uni-potsdam.de/de/pogs/"
    },
    {
     "when": "2014",
@@ -176,7 +203,9 @@
     "o_en": "Potsdam Graduate School, University of Potsdam",
     "n_de": "Workshop beim PhDay",
     "n_en": "Workshop at PhDay",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/up.png",
+    "url": "https://www.uni-potsdam.de/de/pogs/"
    }
   ]
  },
@@ -192,7 +221,9 @@
     "o_en": "European Consortium for Political Research, University of Bamberg",
     "n_de": "Kurse: Introduction to Qualitative Interpretive Methods · Introduction to MAXQDA",
     "n_en": "Courses: Introduction to Qualitative Interpretive Methods · Introduction to MAXQDA",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/ecpr.png",
+    "url": "https://ecpr.eu/"
    },
    {
     "when": "2015",
@@ -202,7 +233,9 @@
     "o_en": "Chair of Sociology of Organisations and Public Administration, University of Potsdam",
     "n_de": "Methodenworkshop mit Prof. Dr. Werner Vogd",
     "n_en": "Methods workshop with Prof. Werner Vogd",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/up.png",
+    "url": "https://www.uni-potsdam.de/"
    },
    {
     "when": "2013",
@@ -212,7 +245,9 @@
     "o_en": "PLS-School, Hamburg",
     "n_de": "Strukturgleichungsmodelle mit SmartPLS",
     "n_en": "Structural equation modelling with SmartPLS",
-    "top": true
+    "top": true,
+    "logo": "",
+    "url": ""
    },
    {
     "when": "2013",
@@ -222,7 +257,9 @@
     "o_en": "fu:stat, Free University of Berlin",
     "n_de": "",
     "n_en": "",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/fu.png",
+    "url": "https://www.fu-berlin.de/"
    },
    {
     "when": "2012",
@@ -232,7 +269,9 @@
     "o_en": "Transparency International Lithuania and Mykolas Romeris University, Vilnius",
     "n_de": "4 ECTS",
     "n_en": "4 ECTS",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/ti.png",
+    "url": "https://www.transparency.org/"
    }
   ]
  },
@@ -248,7 +287,9 @@
     "o_en": "Heinrich Böll Foundation Baden-Württemberg",
     "n_de": "Online-Seminar",
     "n_en": "Online seminar",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2024",
@@ -258,7 +299,9 @@
     "o_en": "Heinrich Böll Foundation Baden-Württemberg",
     "n_de": "",
     "n_en": "",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2024",
@@ -268,7 +311,9 @@
     "o_en": "Heinrich Böll Foundation Saxony-Anhalt",
     "n_de": "Online-Seminar",
     "n_en": "Online seminar",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2023",
@@ -278,7 +323,9 @@
     "o_en": "Heinrich Böll Foundation Saxony-Anhalt",
     "n_de": "Online-Seminar",
     "n_en": "Online seminar",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2021",
@@ -288,7 +335,9 @@
     "o_en": "Heinrich Böll Foundation Baden-Württemberg",
     "n_de": "Online-Seminar",
     "n_en": "Online seminar",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2021",
@@ -298,7 +347,9 @@
     "o_en": "Heinrich Böll Foundation Baden-Württemberg",
     "n_de": "Online-Seminar",
     "n_en": "Online seminar",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2021",
@@ -308,7 +359,9 @@
     "o_en": "Heinrich Böll Foundation Hamburg",
     "n_de": "",
     "n_en": "",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2021",
@@ -318,7 +371,9 @@
     "o_en": "Heinrich Böll Foundation education centre Berlin",
     "n_de": "Online-Seminar",
     "n_en": "Online seminar",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2021",
@@ -328,7 +383,9 @@
     "o_en": "Heinrich Böll Foundation Schleswig-Holstein",
     "n_de": "Online-Seminar",
     "n_en": "Online seminar",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2021",
@@ -338,7 +395,9 @@
     "o_en": "Heinrich Böll Foundation education centre Berlin",
     "n_de": "Zweitägiges Online-Seminar",
     "n_en": "Two-day online seminar",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2021",
@@ -348,7 +407,9 @@
     "o_en": "GreenCampus",
     "n_de": "Online-Weiterbildung",
     "n_en": "Online course",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/de/greencampus"
    },
    {
     "when": "2020",
@@ -358,7 +419,9 @@
     "o_en": "GreenCampus",
     "n_de": "",
     "n_en": "",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/de/greencampus"
    },
    {
     "when": "2020",
@@ -368,7 +431,9 @@
     "o_en": "Heinrich Böll Foundation Baden-Württemberg",
     "n_de": "",
     "n_en": "",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2020",
@@ -378,7 +443,9 @@
     "o_en": "Heinrich Böll Foundation",
     "n_de": "",
     "n_en": "",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2014",
@@ -388,7 +455,9 @@
     "o_en": "Heinrich Böll Foundation Saxony-Anhalt, Halle",
     "n_de": "",
     "n_en": "",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "2011",
@@ -398,7 +467,9 @@
     "o_en": "Heinrich Böll Foundation Brandenburg, Potsdam",
     "n_de": "",
     "n_en": "",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/"
    },
    {
     "when": "",
@@ -408,7 +479,9 @@
     "o_en": "GreenCampus",
     "n_de": "Sand im Getriebe!? Konfliktmanagement für politisch Engagierte · Diskriminierungssensible Sprache",
     "n_en": "Conflict management for political activists · discrimination-sensitive language",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/de/greencampus"
    }
   ]
  },
@@ -424,7 +497,9 @@
     "o_en": "Schwarzkopf Foundation Young Europe, The Hague",
     "n_de": "Deutsch-niederländischer Workshop für 20 ausgewählte Studierende; Ergebnisse diskutiert mit den Außenministern Frank-Walter Steinmeier und Frans Timmermans beim Deutsch-Niederländischen Forum",
     "n_en": "German-Dutch workshop for 20 selected students; results discussed with foreign ministers Frank-Walter Steinmeier and Frans Timmermans at the German-Dutch Forum",
-    "top": true
+    "top": true,
+    "logo": "",
+    "url": "https://schwarzkopf-stiftung.de/"
    },
    {
     "when": "2014",
@@ -434,7 +509,9 @@
     "o_en": "Engagement Global, Bread for the World, Catholic Fund and Stiftung Nord-Süd-Brücken, Berlin",
     "n_de": "",
     "n_en": "",
-    "top": true
+    "top": true,
+    "logo": "/uploads/logos/engagementglobal.png",
+    "url": "https://www.engagement-global.de/"
    }
   ]
  }
