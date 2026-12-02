@@ -12,9 +12,9 @@ const s = t[lang];
 const other = lang === 'de' ? 'en' : 'de';
 const altHref = alt ?? routes.home[other];
 const nav = [
-  { k: 'home' },
+  { k: 'home' }, { k: 'blog' },
   { k: 'about', sub: ['profile', 'engagement', 'training', 'studies'] },
-  { k: 'pubs' }, { k: 'talks' }, { k: 'press' }, { k: 'blog' }, { k: 'contact' },
+  { k: 'pubs' }, { k: 'talks' }, { k: 'press' }, { k: 'contact' },
 ];
 const href = (k) => routes[k === 'profile' ? 'about' : k][lang];
 const isCur = (k) => current === k || (k === 'profile' && current === 'about');
