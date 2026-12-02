@@ -257,3 +257,6 @@ html.riso .pc-img.riso-shadow::before { transform: translate(5px, 5px); border-r
 .contact-profiles a:hover { border-color: var(--rost); }
 .contact-profiles strong { display: block; color: var(--rost); }
 .contact-profiles span { display: block; font-size: .88rem; line-height: 1.35; color: var(--mu); margin-top: 2px; }
+.home-contact { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; background: #fff; border: 1px solid var(--ln); border-radius: 8px; padding: 18px 22px; margin-top: 2.4rem; }
+.home-contact h2 { margin: 0 0 .2rem; font-size: 1.2rem; }
+.home-contact p { margin: 0; }
