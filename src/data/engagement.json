@@ -221,7 +221,49 @@
     "o_de": "Public Administration · Information Polity · Internet Policy Review · International Journal of Public Administration in the Digital Age · Politikon – The IAPSS Journal of Political Science · Key Issues · Hawaii International Conference on System Sciences · Internationale Tagung Wirtschaftsinformatik",
     "o_en": "Public Administration · Information Polity · Internet Policy Review · International Journal of Public Administration in the Digital Age · Politikon – The IAPSS Journal of Political Science · Key Issues · Hawaii International Conference on System Sciences · International Conference on Wirtschaftsinformatik",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "links": [
+     {
+      "de": "Public Administration",
+      "en": "Public Administration",
+      "url": "https://onlinelibrary.wiley.com/journal/14679299"
+     },
+     {
+      "de": "Information Polity",
+      "en": "Information Polity",
+      "url": "https://journals.sagepub.com/home/ipo"
+     },
+     {
+      "de": "Internet Policy Review",
+      "en": "Internet Policy Review",
+      "url": "https://policyreview.info/"
+     },
+     {
+      "de": "International Journal of Public Administration in the Digital Age",
+      "en": "International Journal of Public Administration in the Digital Age",
+      "url": "https://www.igi-global.com/journal/international-journal-public-administration-digital/70583"
+     },
+     {
+      "de": "Politikon – The IAPSS Journal of Political Science",
+      "en": "Politikon – The IAPSS Journal of Political Science",
+      "url": "https://politikon.iapss.org/"
+     },
+     {
+      "de": "Key Issues",
+      "en": "Key Issues",
+      "url": ""
+     },
+     {
+      "de": "Hawaii International Conference on System Sciences",
+      "en": "Hawaii International Conference on System Sciences",
+      "url": "https://hicss.hawaii.edu/"
+     },
+     {
+      "de": "Internationale Tagung Wirtschaftsinformatik",
+      "en": "International Conference on Wirtschaftsinformatik",
+      "url": "https://aisel.aisnet.org/wi/"
+     }
+    ]
    }
   ]
  }
