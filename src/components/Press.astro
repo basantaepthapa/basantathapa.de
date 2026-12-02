@@ -32,7 +32,7 @@ const fmt = (d) => {
     : date.toLocaleDateString(de ? 'de-DE' : 'en-GB', { month: 'long', timeZone: 'UTC' });
 };
 ---
-<Base lang={lang} title={s.nav.press} current="press" alt={routes.press[de ? 'en' : 'de']}>
+<Base lang={lang} title={s.nav.press} current="press" alt={routes.press[de ? 'en' : 'de']} banner="presse">
   <h1>{s.nav.press}</h1>
   <p class="note">{de
     ? 'Podcasts, Interviews, Zitate in Artikeln und Berichte. Eigene Gastbeiträge, Kolumnen und Blogbeiträge stehen unter Publikationen.'

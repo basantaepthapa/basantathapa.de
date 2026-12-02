@@ -15,7 +15,7 @@ for (const e of talks) {
 }
 groups.sort((a, b) => b.name.localeCompare(a.name));
 ---
-<Base lang={lang} title={s.nav.talks} current="talks" alt={routes.talks[de ? 'en' : 'de']}>
+<Base lang={lang} title={s.nav.talks} current="talks" alt={routes.talks[de ? 'en' : 'de']} banner="vortraege">
   <h1>{s.nav.talks}</h1>
   <p class="note">{de ? 'Englischsprachige Titel und Veranstaltungen stehen im Original.' : 'Titles of German-language talks and events are translated and marked "(in German)".'}</p>
   <Toc lang={lang} items={groups.map((g) => ({ id: `y${g.name}`, label: g.name, count: g.items.length }))} />

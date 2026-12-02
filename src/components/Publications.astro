@@ -26,7 +26,7 @@ for (const e of pubs) {
   g.items.push(e);
 }
 ---
-<Base lang={lang} title={s.nav.pubs} current="pubs" alt={routes.pubs[de ? 'en' : 'de']}>
+<Base lang={lang} title={s.nav.pubs} current="pubs" alt={routes.pubs[de ? 'en' : 'de']} banner="publikationen">
   <h1>{s.nav.pubs}</h1>
   <p class="note">{de ? 'Die Einträge stehen in der Originalsprache.' : 'Titles of German-language publications are translated and marked "(in German)".'}</p>
   <Toc lang={lang} items={groups.map((g) => ({ id: slug(g.name), label: label(g.name), count: g.items.length }))} />

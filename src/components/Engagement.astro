@@ -7,7 +7,7 @@ const { lang } = Astro.props;
 const s = t[lang];
 const de = lang === 'de';
 ---
-<Base lang={lang} title={s.nav.engagement} current="engagement" alt={routes.engagement[de ? 'en' : 'de']}>
+<Base lang={lang} title={s.nav.engagement} current="engagement" alt={routes.engagement[de ? 'en' : 'de']} banner="engagement">
   <h1>{s.nav.engagement}</h1>
   <p class="note">{de
     ? 'Neben meiner Arbeit engagiere ich mich in Gremien, Jurys und Netzwerken rund um die Digitalisierung der Verwaltung. Früher habe ich auch an Hochschulen unterrichtet.'

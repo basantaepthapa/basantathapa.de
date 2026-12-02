@@ -7,7 +7,7 @@ import '@fontsource/source-sans-3/600.css';
 import '../styles/global.css';
 import { routes, t, SOCIAL, SAME_AS } from '../i18n.js';
 
-const { lang = 'de', title, description = '', current = '', alt, contentLang } = Astro.props;
+const { lang = 'de', title, description = '', current = '', alt, contentLang, banner } = Astro.props;
 const s = t[lang];
 const other = lang === 'de' ? 'en' : 'de';
 const altHref = alt ?? routes.home[other];
@@ -77,6 +77,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     </div>
   </header>
   <main id="inhalt" class="wrap">
+    {banner && <figure class="page-banner riso-shadow"><img src={`/uploads/banner/${banner}.jpg`} alt="" width="2000" height="500" /></figure>}
     <slot />
   </main>
   <footer class="site-footer" lang={lang}>

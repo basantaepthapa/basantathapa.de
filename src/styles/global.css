@@ -242,3 +242,6 @@ html.riso .pc-img.riso-shadow::before { transform: translate(5px, 5px); border-r
   .pc-ex { display: none; }
 }
 .foot-social a + a { margin-left: 12px; }
+.page-banner { margin: 0 0 1.6rem; position: relative; }
+.page-banner img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 1; object-fit: cover; }
+@media (max-width: 600px) { .page-banner img { aspect-ratio: 5 / 2; } }
