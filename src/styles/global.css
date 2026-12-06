@@ -260,3 +260,9 @@ html.riso .pc-img.riso-shadow::before { transform: translate(5px, 5px); border-r
 .home-contact { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; background: #fff; border: 1px solid var(--ln); border-radius: 8px; padding: 18px 22px; margin-top: 2.4rem; }
 .home-contact h2 { margin: 0 0 .2rem; font-size: 1.2rem; }
 .home-contact p { margin: 0; }
+/* Über mich: lockerer setzen */
+.cv-sec { margin-top: 3.2rem; }
+.cv-sec:first-of-type { margin-top: 1.6rem; }
+.cv-sec h3 { margin-top: 0; margin-bottom: 1rem; }
+.cv-all, .cv-more { margin-top: 1rem; }
+main section + section { margin-top: 3.6rem; }
