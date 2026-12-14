@@ -94,12 +94,14 @@
   "items": [
    {
     "when": "seit 2026",
-    "t_de": "Gesellschaft für Programmforschung in der öffentlichen Verwaltung (GfP)",
-    "t_en": "Society for Programme Research in Public Administration (GfP)",
+    "t_de": "Gesellschaft für Programmforschung (GfP)",
+    "t_en": "Society for Programme Research (GfP)",
     "o_de": "",
     "o_en": "",
     "n_de": "",
-    "n_en": ""
+    "n_en": "",
+    "logo": "",
+    "url": "https://www.programmforschung.org/"
    },
    {
     "when": "seit 2019",
