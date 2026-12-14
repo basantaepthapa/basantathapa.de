@@ -93,6 +93,15 @@
   "en": "Memberships",
   "items": [
    {
+    "when": "seit 2026",
+    "t_de": "Gesellschaft für Programmforschung in der öffentlichen Verwaltung (GfP)",
+    "t_en": "Society for Programme Research in Public Administration (GfP)",
+    "o_de": "",
+    "o_en": "",
+    "n_de": "",
+    "n_en": ""
+   },
+   {
     "when": "seit 2019",
     "t_de": "D64 – Zentrum für Digitalen Fortschritt",
     "t_en": "D64 – Centre for Digital Progress",
