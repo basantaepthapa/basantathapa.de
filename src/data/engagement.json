@@ -26,6 +26,17 @@
     "url": "https://publicservicelab.de/"
    },
    {
+    "when": "seit 2026",
+    "t_de": "Vorstandsmitglied",
+    "t_en": "Board member",
+    "o_de": "Gesellschaft für Programmforschung (GfP)",
+    "o_en": "Society for Programme Research (GfP)",
+    "n_de": "",
+    "n_en": "",
+    "logo": "/uploads/logos/gfp.png",
+    "url": "https://www.programmforschung.org/"
+   },
+   {
     "when": "seit 2024",
     "t_de": "Sachkundiges Mitglied",
     "t_en": "Expert member",
@@ -109,8 +120,8 @@
     "t_en": "Society for Programme Research (GfP)",
     "o_de": "",
     "o_en": "",
-    "n_de": "Vorstandsmitglied",
-    "n_en": "Board member",
+    "n_de": "",
+    "n_en": "",
     "logo": "/uploads/logos/gfp.png",
     "url": "https://www.programmforschung.org/"
    },
