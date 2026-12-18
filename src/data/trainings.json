@@ -118,7 +118,7 @@
     "url": "https://www.dtad.com/"
    },
    {
-    "when": "2018–2022",
+    "when": "2019",
     "t_de": "Crashkurs Design Thinking",
     "t_en": "Design thinking crash course",
     "o_de": "Fraunhofer FOKUS, Berlin",
@@ -172,7 +172,7 @@
     "url": "https://www.berlin.de/vhs/volkshochschulen/friedrichshain-kreuzberg/"
    },
    {
-    "when": "2018–2022",
+    "when": "2020",
     "t_de": "Urheberrechtsfragen zwischen Creative Commons und Zitationsrecht",
     "t_en": "Copyright between Creative Commons and quotation rights",
     "o_de": "Fraunhofer FOKUS, Berlin",
@@ -329,6 +329,30 @@
    },
    {
     "when": "2021",
+    "t_de": "Diskriminierungssensible Sprache",
+    "t_en": "Discrimination-sensitive language",
+    "o_de": "GreenCampus",
+    "o_en": "GreenCampus",
+    "n_de": "25. November 2021",
+    "n_en": "25 November 2021",
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/de/greencampus"
+   },
+   {
+    "when": "2021",
+    "t_de": "Sand im Getriebe!? Konfliktmanagement für politisch Engagierte",
+    "t_en": "Grit in the gears? Conflict management for political activists",
+    "o_de": "GreenCampus",
+    "o_en": "GreenCampus",
+    "n_de": "18. und 25. Oktober 2021",
+    "n_en": "18 and 25 October 2021",
+    "top": true,
+    "logo": "/uploads/logos/boell.png",
+    "url": "https://www.boell.de/de/greencampus"
+   },
+   {
+    "when": "2021",
     "t_de": "Interaktion, Partizipation und Gemeinschaftsgefühl im digitalen Stuhlkreis",
     "t_en": "Interaction, participation and community in online formats",
     "o_de": "Heinrich-Böll-Stiftung Baden-Württemberg",
@@ -470,18 +494,6 @@
     "top": true,
     "logo": "/uploads/logos/boell.png",
     "url": "https://www.boell.de/"
-   },
-   {
-    "when": "",
-    "t_de": "Weitere Seminare",
-    "t_en": "Further seminars",
-    "o_de": "GreenCampus",
-    "o_en": "GreenCampus",
-    "n_de": "Sand im Getriebe!? Konfliktmanagement für politisch Engagierte · Diskriminierungssensible Sprache",
-    "n_en": "Conflict management for political activists · discrimination-sensitive language",
-    "top": true,
-    "logo": "/uploads/logos/boell.png",
-    "url": "https://www.boell.de/de/greencampus"
    }
   ]
  },
