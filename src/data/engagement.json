@@ -104,17 +104,6 @@
   "en": "Memberships",
   "items": [
    {
-    "when": "seit 2025",
-    "t_de": "Deutsche Sektion des Internationalen Instituts für Verwaltungswissenschaften (IIAS)",
-    "t_en": "International Institute of Administrative Sciences (IIAS), German Section",
-    "o_de": "",
-    "o_en": "",
-    "n_de": "",
-    "n_en": "",
-    "logo": "/uploads/logos/iias.png",
-    "url": "https://www.deutschesektion-iias.de/home"
-   },
-   {
     "when": "seit 2026",
     "t_de": "Gesellschaft für Programmforschung (GfP)",
     "t_en": "Society for Programme Research (GfP)",
@@ -124,6 +113,17 @@
     "n_en": "",
     "logo": "/uploads/logos/gfp.png",
     "url": "https://www.programmforschung.org/"
+   },
+   {
+    "when": "seit 2025",
+    "t_de": "Deutsche Sektion des Internationalen Instituts für Verwaltungswissenschaften (IIAS)",
+    "t_en": "International Institute of Administrative Sciences (IIAS), German Section",
+    "o_de": "",
+    "o_en": "",
+    "n_de": "",
+    "n_en": "",
+    "logo": "/uploads/logos/iias.png",
+    "url": "https://www.deutschesektion-iias.de/home"
    },
    {
     "when": "seit 2019",
